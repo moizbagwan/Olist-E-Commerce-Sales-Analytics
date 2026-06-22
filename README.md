@@ -1,6 +1,17 @@
 # 📊 Olist E-Commerce Sales Analytics
 
 ## Overview
+<img width="1902" height="858" alt="Monthly Revenue Trend" src="https://github.com/user-attachments/assets/b57fcf73-314c-4e56-a9a3-467d9c068824" />
+
+<img width="1874" height="761" alt="Revenue by Category Over Time" src="https://github.com/user-attachments/assets/35c0c1c7-d281-4a49-a930-e1176e616725" />
+
+<img width="1844" height="567" alt="Customers per Segment" src="https://github.com/user-attachments/assets/488c0805-ef9b-4bcd-98e9-768e09a59364" />
+
+<img width="1856" height="686" alt="Delivary Review" src="https://github.com/user-attachments/assets/57626852-00e0-48b2-b642-b5740f844e30" />
+
+<img width="1864" height="660" alt="Actual vs Target Revenue" src="https://github.com/user-attachments/assets/7c7f2336-1123-4c58-9f2f-14df7d74de30" />
+
+<img width="1901" height="421" alt="All States — Target Achievement" src="https://github.com/user-attachments/assets/721b645a-33de-4f87-b90b-87c7a2629c46" />
 
 This project presents an end-to-end Data Analytics workflow using the Brazilian E-Commerce Public Dataset by Olist.
 
