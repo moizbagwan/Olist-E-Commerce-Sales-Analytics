@@ -1,0 +1,7 @@
+segment,customers,avg_monetary,avg_frequency,avg_order_value,orders_per_year,projected_CLV,total_segment_value
+At Risk (high value),5962,312.31,1.14,273.96,0.6,328.75,1960007.5
+Champions,6493,312.13,1.18,264.52,0.62,328.0,2129704.0
+Lost,14986,162.96,1.0,162.96,0.53,172.74,2588681.64
+Loyal Customers,18560,210.92,1.04,202.81,0.55,223.09,4140550.4
+Needs Attention,32372,84.28,1.01,83.45,0.53,88.46,2863627.12
+New Customers,14984,163.43,1.0,163.43,0.53,173.24,2595828.16
