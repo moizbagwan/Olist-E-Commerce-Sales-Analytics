@@ -50,7 +50,12 @@ The dataset contains:
 * Sellers
 * Geolocation Information
 
-**Note:** Raw source CSV files are not included in this repository to keep the project lightweight.
+**Note:** Raw source CSV files are not included in this repository to keep the project lightweight. You can download the original dataset from Kaggle:
+
+Dataset Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The dataset contains Brazilian e-commerce data from Olist, including customer information, orders, products, payments, reviews, and delivery details used for sales and customer analytics.
+
 
 ---
 
